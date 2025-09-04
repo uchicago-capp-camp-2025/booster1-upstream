@@ -9,9 +9,9 @@ roll1 = boston.get_largest_roll(3)
 print(f"The value of roll1 should be 4.  The value of roll1 is {roll1}\n")
 
 roll2 = boston.get_largest_roll(2)
-print(f"The value of roll2 should be 6.  The value of roll1 is {roll2}\n")
+print(f"The value of roll2 should be 6.  The value of roll2 is {roll2}\n")
 print(f"roll2: {roll2}\n")
 
 roll3 = boston.get_largest_roll(1)
-print(f"The value of roll3 should be 2.  The value of roll1 is {roll3}\n")
+print(f"The value of roll3 should be 2.  The value of roll3 is {roll3}\n")
 
